@@ -76,6 +76,21 @@ DELETE http://localhost:3000/estudiantes/1
 | 201    | Registrado exitosamente  |
 | 404    | Estudiante no encontrado |
 
+
+Checklist de Requerimientos — index.js
+
+| Requerimiento             | Estado     | Evidencia en tu código                                          |
+|---------------------------|------------|-----------------------------------------------------------------|
+| Configuración de Express  | ✅ Cumple  | const express = require('express') y const app = express()     |
+| Middleware JSON            | ✅ Cumple  | app.use(express.json())                                         |
+| Array de estudiantes      | ✅ Cumple  | Tienes el array estudiantes con 3 objetos                       |
+| GET all estudiantes       | ✅ Cumple  | app.get('/estudiantes', ...) que devuelve todos                 |
+| GET by id                 | ✅ Cumple  | app.get('/estudiantes/:estudianteId', ...) con validación       |
+| POST crear estudiante     | ✅ Cumple  | app.post('/estudiantes', ...) con generación de ID              |
+| PUT actualizar completo   | ✅ Cumple  | app.put('/estudiantes/:estudianteId', ...) actualiza los campos |
+| DELETE eliminar           | ✅ Cumple  | app.delete('/estudiantes/:estudianteId', ...) con splice        |
+| Puerto 3000               | ✅ Cumple  | app.listen(3000, ...)                                           |
+
 ## Tecnologías
 
 - Node.js
