@@ -77,7 +77,7 @@ DELETE http://localhost:3000/estudiantes/1
 | 404    | Estudiante no encontrado |
 
 
-Checklist de Requerimientos — index.js
+## Checklist de Requerimientos — index.js
 
 | Requerimiento             | Estado     | Evidencia en tu código                                          |
 |---------------------------|------------|-----------------------------------------------------------------|
